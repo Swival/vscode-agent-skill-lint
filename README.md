@@ -1,5 +1,7 @@
 # Agent Skill Lint
 
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/jedisct1.agent-skill-lint)](https://marketplace.visualstudio.com/items?itemName=jedisct1.agent-skill-lint)
+
 Lint [SKILL.md](https://agentskills.io) files directly in VS Code using [`skillscheck`](https://pypi.org/project/skillscheck/).
 
 Save a `SKILL.md` and see errors, warnings, and suggestions inline: no terminal needed.
@@ -25,7 +27,7 @@ Or point to a specific binary with the `agentSkillLint.executable` setting.
 
 ## Quick Start
 
-1. Install the extension
+1. [Install the extension](https://marketplace.visualstudio.com/items?itemName=jedisct1.agent-skill-lint)
 2. Open a folder containing one or more `SKILL.md` files
 3. Save a `SKILL.md`: diagnostics appear inline
 4. If nothing happens, open `View > Output > Agent Skill Lint` to check for errors
